@@ -100,3 +100,12 @@ Nếu file danh sách doanh nghiệp bị mất hoặc hỏng, ứng dụng hi�
 - Mỗi thông báo lỗi có mã tham chiếu; nhật ký nằm ở `%LOCALAPPDATA%\HoaDonDienTu\logs` (đã che mật khẩu, mã phiên, cookie và nội dung XML).
 - Khi cần hỗ trợ, gửi: phiên bản ứng dụng, file nhật ký của ngày lỗi, mã tham chiếu và mô tả thao tác. **Đừng gửi** mật khẩu, mã xác nhận, mã phiên hay nội dung hóa đơn.
 - Bảng nguyên nhân và cách xử lý thường gặp: [runbook](../runbooks/build-release-support.md) mục 6.
+
+## 12. Nhóm Dịch vụ công thuế
+
+Khi mở ứng dụng, chọn **Dịch vụ công thuế** ở màn chọn nhóm (hoặc bấm **Đổi nhóm** trên ribbon khi đang dùng). Nhóm này chỉ để **xem**, không nộp hồ sơ hay nộp tiền.
+
+- **Đăng nhập:** nhập mật khẩu và mã CAPTCHA hiện trên màn hình (MST là MST doanh nghiệp đang chọn). Bấm biểu tượng làm mới nếu không đọc được ảnh.
+- **Danh mục TTHC:** tìm thủ tục theo từ khóa/lĩnh vực, xem chi tiết, xuất Excel.
+- **Tra cứu hồ sơ:** chọn *Nguồn* (hồ sơ đã nộp trên Dịch vụ công hoặc Thuế điện tử, hồ sơ lưu tạm, phản ánh quyết toán, thông báo lệ phí trước bạ), chọn khoảng ngày rồi **Tìm**. Hai nguồn hồ sơ đã nộp cần nhập CAPTCHA; các nguồn còn lại thì không. Nguồn có nhãn "chưa kiểm chứng" có thể hiển thị cột chưa đúng ý, và chỉ hiện trang đầu; gặp lỗi hãy gửi ảnh màn hình cho đơn vị hỗ trợ (che MST nếu cần).
+- Cổng Dịch vụ công chỉ cho **một tab** mỗi trình duyệt: không mở cổng này ở trình duyệt khác khi đang tra cứu trong ứng dụng.
