@@ -465,6 +465,7 @@ Mẫu tên file:
 - Không hiển thị token, cookie hoặc dữ liệu xác thực kỹ thuật.
 - Khi có tác vụ chạy, đóng ứng dụng phải hỏi `Tiếp tục chạy`, `Tạm dừng và thoát` hoặc `Hủy` theo khả năng kỹ thuật đã xác minh.
 - Trong ServiceMode, tên và MST đang hoạt động phải luôn hiển thị tại các màn hình tải, xuất, khôi phục và thao tác dữ liệu.
+- Sau khi qua cổng bản quyền, ứng dụng hiện màn chọn nhóm chức năng (Hóa đơn điện tử hoặc Dịch vụ công thuế, nhóm dùng gần nhất chọn sẵn; đóng màn này là thoát). Mọi mô tả ở mục 10 chỉ áp dụng cho nhóm Hóa đơn; nhóm Dịch vụ công xem [SRS-DVC](../dich-vu-cong/requirements/SRS-DVC.md). Ribbon của shell Hóa đơn có lệnh `Đổi nhóm chức năng`: khi có tác vụ đang chạy phải hỏi xác nhận, và việc đổi nhóm giữ nguyên phiên của nhóm kia (chi tiết: [DD-DVC-00](../dich-vu-cong/detail-design/DD-DVC-00-GROUP-CHOOSER.md)).
 - ReadOnlyServiceMode phải có nhãn `Chỉ đọc – cần gia hạn licence` và vô hiệu hóa hành động bị khóa bằng cả UI lẫn application service.
 
 ## 11. Giao diện bên ngoài

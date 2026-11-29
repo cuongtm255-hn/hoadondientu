@@ -227,7 +227,7 @@ Nhóm thứ hai của phần mềm, tài liệu và tiến độ tách riêng �
 
 | Tính năng | Tài liệu | Trạng thái | Kiểm chứng |
 |---|---|---|---|
-| FT-DVC-00 Chọn nhóm, Đổi nhóm | [DD-DVC-00](../dich-vu-cong/detail-design/DD-DVC-00-GROUP-CHOOSER.md) | ✅ (TD00-01..04); còn TD00-05 sửa SRS/FT-01 nhóm Hóa đơn (chờ duyệt) | Đã thử tay |
+| FT-DVC-00 Chọn nhóm, Đổi nhóm | [DD-DVC-00](../dich-vu-cong/detail-design/DD-DVC-00-GROUP-CHOOSER.md) | ✅ (TD00-01..04); TD00-05 đã sửa SRS/FT-01 nhóm Hóa đơn (29/11/2026, chờ duyệt nội dung) | Đã thử tay |
 | FT-DVC-01 Đăng nhập DVC | [DD-DVC-01](../dich-vu-cong/detail-design/DD-DVC-01-LOGIN.md) | ✅ Debug giả + Release thật (TD01-01..05) | Đã thử Release với tài khoản thật. Chưa thử đăng xuất |
 | FT-DVC-02 Danh mục TTHC + chi tiết | [DD-DVC-02](../dich-vu-cong/detail-design/DD-DVC-02-TTHC-CATALOG.md) | ✅ (TD02-01..09) | Đã thử Release với cổng thật. Chưa thử khi đang đăng nhập |
 | FT-DVC-03 Hồ sơ đã nộp | [DD-DVC-03](../dich-vu-cong/detail-design/DD-DVC-03-SUBMITTED-FILES.md) | ✅ Tab Dịch vụ công (TD03-01..09); ✅ tab thuế điện tử (TD03-10, đã thử Release) | Đã thử Release với hồ sơ thật (1 trang). **Chưa thử đổi trang nhiều trang** (giả định không cần CAPTCHA mới) |

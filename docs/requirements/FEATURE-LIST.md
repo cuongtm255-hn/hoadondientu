@@ -41,7 +41,7 @@ Mỗi tính năng (`FT-xx`) có đúng một tài liệu detail design chính (`
 
 ### FT-01 — Khung chương trình, khởi động và điều hướng
 
-- **Mô tả:** Solution/project, composition root, `MainShellForm` (thanh điều hướng trái, header, status strip), xác định `Standard`/`Service`/`ReadOnlyService`, route khởi động, đóng ứng dụng, xử lý lỗi/logging chung.
+- **Mô tả:** Solution/project, composition root, `MainShellForm` (thanh điều hướng trái, header, status strip), xác định `Standard`/`Service`/`ReadOnlyService`, route khởi động (sau cổng bản quyền có màn chọn nhóm Hóa đơn/Dịch vụ công và lệnh "Đổi nhóm", xem FT-DVC-00), đóng ứng dụng, xử lý lỗi/logging chung.
 - **SRS:** BR-001, BR-016, FR-COMP-001, FR-COMP-006, FR-COMP-009, mục 10.1, NFR-USE-001..003, 006..007, NFR-PERF-001, 003, NFR-MNT-001, 006.
 - **Phụ thuộc:** FT-04 (interface entitlement), FT-03 (catalog).
 - **Nghiệm thu:** AC-12; Service luôn mở SCR-10 khi khởi động.
