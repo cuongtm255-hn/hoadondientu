@@ -15,9 +15,12 @@ namespace HoaDonDienTu.WinForms.Groups
         private readonly KryptonButton _invoice;
         private readonly KryptonButton _publicService;
 
-        public GroupChooserForm(AppGroup suggested, bool mockMode)
+        public GroupChooserForm(AppGroup suggested, bool testBuild)
         {
-            Text = mockMode ? "Hóa đơn điện tử — Chọn nhóm chức năng [MÔ PHỎNG]" : "Hóa đơn điện tử — Chọn nhóm chức năng";
+            Text = "Hóa đơn điện tử — Chọn nhóm chức năng";
+#if DEBUG
+            if (testBuild) Text += " [MÔ PHỎNG]";
+#endif
             StartPosition = FormStartPosition.CenterScreen;
             FormBorderStyle = FormBorderStyle.FixedDialog;
             MaximizeBox = false;

@@ -57,16 +57,16 @@ namespace HoaDonDienTu.WinForms
                 var groupStore = new HoaDonDienTu.Infrastructure.Settings.FileGroupPreferenceStore(System.IO.Path.Combine(
                     Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "HoaDonDienTu", "last-group.txt"));
 #if DEBUG
-                const bool mockMode = true;
+                const bool testBuild = true;
 #else
-                const bool mockMode = false;
+                const bool testBuild = false;
 #endif
                 // Màn chọn lặp lại khi người dùng đổi nhóm từ cửa sổ Dịch vụ công lúc mới mở.
                 while (true)
                 {
                     HoaDonDienTu.Application.Groups.AppGroup chosen;
                     using (var chooser = new HoaDonDienTu.WinForms.Groups.GroupChooserForm(
-                        groupStore.GetLastGroup() ?? HoaDonDienTu.Application.Groups.AppGroup.Invoice, mockMode))
+                        groupStore.GetLastGroup() ?? HoaDonDienTu.Application.Groups.AppGroup.Invoice, testBuild))
                     {
                         if (chooser.ShowDialog() != DialogResult.OK) return;
                         chosen = chooser.Selected;
