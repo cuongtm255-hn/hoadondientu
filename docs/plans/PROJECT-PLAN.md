@@ -247,3 +247,5 @@ Nhóm thứ hai của phần mềm, tài liệu và tiến độ tách riêng �
 **Thứ tự đề xuất tiếp theo:** thử tab thuế điện tử ở Release; DD cho lưu tạm, phản ánh, LPTB (cần đăng nhập và dữ liệu thật); kiểm chứng đổi trang khi có tài khoản nhiều hồ sơ; thử đăng xuất và TTHC khi đang đăng nhập.
 
 **Cập nhật 28/11/2026:** thử Release xong phần có thể thử. Đổi trang nhiều trang và hồ sơ lưu tạm thiếu dữ liệu để kiểm; chủ sản phẩm chốt coi giả định hiện tại là đúng (vẫn là rủi ro chưa kiểm chứng). Phản ánh, LPTB, đất đai: cột/dòng dữ liệu cũng chưa kiểm chứng vì tài khoản thử không có bản ghi.
+
+**Cập nhật 29/11/2026:** TD00-05 xong (SRS 10.1, FT-01). Đóng gói **1.1.0** (nhóm Dịch vụ công): `dist/HoaDonDienTu-1.1.0-win-x86.zip` (103,1 MB), Check-Release đạt, chưa ký số, chưa thử trên máy Windows sạch. Check-Release bắt được nhãn "[MÔ PHỎNG]" của màn chọn nhóm lọt vào Release, đã sửa bằng `#if DEBUG`. Ghi chú: [RELEASE-NOTES-1.1.0](../release/RELEASE-NOTES-1.1.0.md).
